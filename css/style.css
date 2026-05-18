@@ -1,0 +1,542 @@
+/* ========================= */
+/* BODY */
+/* ========================= */
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #dbeafe, #f0f9ff);
+}
+
+
+/* ========================= */
+/* NAVBAR */
+/* ========================= */
+
+nav{
+    background-color: #002b5c;
+
+    padding: 20px 40px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+
+/* LOGO */
+
+.logo{
+    color: white;
+
+    font-size: 42px;
+
+    font-weight: bold;
+}
+
+
+/* NAVIGATION LINKS */
+
+.nav-links{
+    display: flex;
+
+    gap: 25px;
+}
+
+.nav-links a{
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 24px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.nav-links a:hover{
+    color: gold;
+}
+
+
+/* ========================= */
+/* HERO SECTION */
+/* ========================= */
+
+.hero{
+    text-align: center;
+
+    padding: 120px 40px;
+}
+
+
+.hero h1{
+    color: #003366;
+
+    font-size: 70px;
+
+    margin-bottom: 20px;
+}
+
+
+.hero p{
+    font-size: 32px;
+
+    color: #222;
+
+    line-height: 1.8;
+
+    max-width: 1000px;
+
+    margin: auto;
+}
+
+
+/* HERO BUTTON */
+
+.hero-btn{
+    display: inline-block;
+
+    margin-top: 40px;
+
+    padding: 18px 35px;
+
+    background-color: #002b5c;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 24px;
+
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+
+.hero-btn:hover{
+    background-color: #004080;
+}
+
+
+/* ========================= */
+/* COMMON CONTENT */
+/* ========================= */
+
+.content-section{
+    padding: 50px;
+}
+
+
+/* MAIN HEADINGS */
+
+h1{
+    text-align: center;
+
+    color: #003366;
+
+    font-size: 65px;
+
+    margin-bottom: 30px;
+}
+
+
+/* COMMON PARAGRAPHS */
+
+.content-section p{
+    font-size: 30px;
+
+    line-height: 1.9;
+
+    color: #222;
+
+    text-align: left;
+
+    margin-top: 30px;
+}
+
+
+/* ========================= */
+/* IMAGE CONTAINER */
+/* ========================= */
+
+.image-container{
+    text-align: center;
+}
+
+
+/* ========================= */
+/* HOME IMAGE */
+/* ========================= */
+
+.home-image{
+    display: block;
+
+    margin: 40px auto;
+
+    width: 850px;
+
+    max-width: 100%;
+
+    height: 450px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+}
+
+
+/* ========================= */
+/* INFO BOX */
+/* ========================= */
+
+.info-box{
+    background-color: white;
+
+    padding: 35px;
+
+    margin-top: 35px;
+
+    border-radius: 20px;
+
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+
+
+.info-box h2{
+    color: #003366;
+
+    font-size: 40px;
+
+    margin-bottom: 20px;
+}
+
+
+.info-box p{
+    font-size: 28px;
+
+    line-height: 1.8;
+
+    color: #222;
+}
+
+
+/* ========================= */
+/* ABOUT PAGE */
+/* ========================= */
+
+.about-image{
+    display: block;
+
+    margin: 40px auto;
+
+    width: 850px;
+
+    max-width: 100%;
+
+    height: 450px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+}
+
+
+/* ========================= */
+/* FACTORS PAGE */
+/* ========================= */
+
+.factor-image{
+    display: block;
+
+    margin: 40px auto;
+
+    width: 850px;
+
+    max-width: 100%;
+
+    height: 450px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+}
+
+
+/* FACTOR BOX */
+
+.factor-box{
+    background-color: white;
+
+    padding: 35px;
+
+    margin-top: 35px;
+
+    border-radius: 20px;
+
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+
+
+.factor-box h2{
+    color: #003366;
+
+    font-size: 40px;
+
+    margin-bottom: 20px;
+}
+
+
+.factor-box p{
+    font-size: 28px;
+
+    line-height: 1.8;
+
+    color: #222;
+}
+
+
+/* ========================= */
+/* INDIA PAGE */
+/* ========================= */
+
+.economic-growth{
+    padding: 50px;
+}
+
+
+/* INDIA IMAGE */
+
+.india-image{
+    display: block;
+
+    margin: 40px auto;
+
+    width: 850px;
+
+    max-width: 100%;
+
+    height: 450px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+}
+
+
+/* INTRO TEXT */
+
+.intro{
+    font-size: 30px;
+
+    line-height: 1.9;
+
+    color: #222;
+}
+
+
+/* SECTION BOX */
+
+.section{
+    background-color: white;
+
+    padding: 35px;
+
+    margin-top: 35px;
+
+    border-radius: 20px;
+
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+
+
+.section h2{
+    color: #003366;
+
+    font-size: 40px;
+
+    margin-bottom: 20px;
+}
+
+
+.section p{
+    font-size: 28px;
+
+    line-height: 1.8;
+
+    color: #222;
+}
+
+
+.section ul{
+    margin-top: 20px;
+
+    padding-left: 40px;
+}
+
+
+.section li{
+    font-size: 26px;
+
+    margin-bottom: 12px;
+
+    color: #003366;
+}
+
+
+/* HISTORY HEADING */
+
+.history-heading{
+    margin-top: 70px;
+}
+
+
+/* TIMELINE BOX */
+
+.timeline{
+    background-color: white;
+
+    padding: 30px;
+
+    margin-top: 30px;
+
+    border-left: 8px solid #003366;
+
+    border-radius: 15px;
+
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+
+.timeline h2{
+    color: #003366;
+
+    font-size: 36px;
+
+    margin-bottom: 15px;
+}
+
+
+.timeline p{
+    font-size: 26px;
+
+    line-height: 1.8;
+
+    color: #222;
+}
+
+
+/* ========================= */
+/* CONTACT PAGE */
+/* ========================= */
+
+.contact-section{
+    padding: 50px;
+}
+
+
+/* CONTACT BOX */
+
+.contact-box{
+    width: 60%;
+
+    margin: 40px auto;
+
+    background-color: white;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+
+
+/* FORM */
+
+form{
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 25px;
+}
+
+
+/* INPUTS */
+
+input,
+textarea{
+    padding: 20px;
+
+    font-size: 24px;
+
+    border: 2px solid #003366;
+
+    border-radius: 10px;
+
+    outline: none;
+}
+
+
+/* BUTTON */
+
+button{
+    background-color: #002b5c;
+
+    color: white;
+
+    font-size: 24px;
+
+    padding: 18px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+button:hover{
+    background-color: #004080;
+}
+
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+footer{
+    background-color: #002b5c;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 15px;
+
+    margin-top: 40px;
+}
+
+
+footer p{
+    margin: 0;
+
+    font-size: 22px;
+}
